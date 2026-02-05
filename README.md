@@ -1,2 +1,2 @@
-# MACReD-
- Multi-Agent Collaborative Reasoning Framework for Reaction Diagram Parsing
+# MACReD
+A Multi-Agent Collaborative Reasoning Framework for Reaction Diagram Parsing
